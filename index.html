@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lights Out - Final Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Lights Out – Final Project</h1>
+<p>Click tiles to toggle them. Turn all tiles white to win!</p>
+
+<div id="game-board"></div>
+
+<button id="resetBtn">New Game</button>
+
+<!-- FOOTER REQUIRED BY PROFESSOR -->
+<footer>
+    <p>Last updated:
+        <span id="lastModified"></span>
+    </p>
+</footer>
+
+<script>
+    var x = document.lastModified;
+    document.getElementById('lastModified').textContent = x;
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
